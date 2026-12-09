@@ -181,9 +181,10 @@ main {
 .video-card video {
     display: block;
     width: 100%;
-    max-height: 250px;
+    height: 180px;
     margin: 12px auto;
     object-fit: contain;
+
 }
 
 /* APA references section */
