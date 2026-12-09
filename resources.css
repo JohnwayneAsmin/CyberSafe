@@ -1,0 +1,286 @@
+
+/* Page background */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #18334a;
+    background-color: #e4f2fc;
+    background-image: radial-gradient(#a9cde3 1px, transparent 1px);
+    background-size: 22px 22px;
+    border-left: 14px solid #8dbedb;
+    border-right: 14px solid #8dbedb;
+}
+
+/* Header */
+header {
+    background-color: #17658f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    border-bottom: 4px solid #38a6d8;
+}
+
+.site-logo {
+    display: block;
+    width: 180px;
+    max-width: 80%;
+    height: auto;
+    margin: 0 auto;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+/* Navigation */
+nav {
+    background-color: #0753a5;
+    text-align: center;
+    padding: 12px 5px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 3px solid #38a6d8;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 9px 12px;
+    margin: 3px;
+    border-radius: 5px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #38a6d8;
+}
+
+/* Main content */
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #8dbedb;
+    border-left: 6px solid #1685bd;
+    border-right: 6px solid #1685bd;
+    border-radius: 10px;
+}
+
+/* Welcome section */
+.welcome {
+    background-color: #eaf6ff;
+    border: 1px solid #b4d6e9;
+    border-left: 5px solid #1685bd;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+.section-label {
+    color: #08778a;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome h2,
+.resource-section h2,
+.video-section h2,
+.references-section h2 {
+    color: #0753a5;
+}
+
+/* Regular images */
+.media-area {
+    margin: 18px auto;
+    text-align: center;
+}
+
+.media-area img {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    max-height: 260px;
+    object-fit: cover;
+    margin: 0 auto;
+    border: 3px solid #b4d6e9;
+    border-radius: 8px;
+}
+
+.media-area figcaption {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #526b7c;
+}
+
+/* Resource sections */
+.resource-section,
+.video-section {
+    margin-top: 30px;
+}
+
+.resource-grid,
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 20px 0;
+}
+
+/* Resource cards */
+.resource-card {
+    background-color: #f0f8ff;
+    border: 1px solid #a9cde3;
+    border-top: 5px solid #1685bd;
+    border-radius: 8px;
+    padding: 18px;
+}
+
+.resource-card:nth-child(even) {
+    border-top-color: #278fa5;
+}
+
+.resource-card h3 {
+    color: #0753a5;
+}
+
+.resource-card p {
+    line-height: 1.5;
+}
+
+.resource-card a {
+    color: #0753a5;
+    font-weight: bold;
+}
+
+.resource-card a:hover {
+    color: #1685bd;
+}
+
+/* Video thumbnails */
+.video-card img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    margin: 12px auto;
+    border: 3px solid #8dbedb;
+    border-radius: 8px;
+}
+
+.video-card a:hover img {
+    border-color: #1685bd;
+}
+
+/* APA references section */
+.references-section {
+    background-color: #eaf6ff;
+    border: 1px solid #a9cde3;
+    border-left: 5px solid #0753a5;
+    padding: 22px;
+    margin-top: 35px;
+    border-radius: 8px;
+}
+
+.reference-list {
+    background-color: white;
+    border: 1px solid #c4ddeb;
+    border-radius: 7px;
+    padding: 20px 30px;
+    margin-top: 18px;
+}
+
+.reference-list p {
+    margin-bottom: 18px;
+    line-height: 1.6;
+    padding-left: 30px;
+    text-indent: -30px;
+    overflow-wrap: anywhere;
+}
+
+.reference-list p:last-child {
+    margin-bottom: 0;
+}
+
+.reference-list a {
+    color: #0753a5;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+}
+
+.reference-list a:hover {
+    color: #1685bd;
+}
+
+.apa-note {
+    color: #526b7c;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* Reminder */
+.reminder {
+    background-color: #dff5f8;
+    border-left: 5px solid #239eae;
+    padding: 16px 20px;
+    border-radius: 7px;
+    margin-top: 25px;
+}
+
+.reminder h3 {
+    color: #08778a;
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    background-color: #17658f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    border-top: 4px solid #38a6d8;
+}
+
+/* Smaller screens */
+@media screen and (max-width: 768px) {
+    body {
+        border-left-width: 6px;
+        border-right-width: 6px;
+    }
+
+    main {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .resource-grid,
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .site-logo {
+        width: 150px;
+    }
+
+    .reference-list {
+        padding: 15px 20px;
+    }
+}
+
+/* Mobile screens */
+@media screen and (max-width: 500px) {
+    main {
+        width: 88%;
+    }
+}

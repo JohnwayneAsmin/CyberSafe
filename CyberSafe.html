@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe - Home</title>
+    <link rel="stylesheet" href="CyberSafe.css">
+</head>
+<body>
+
+    <header>
+        <img src="CyberSafeLogo.png" alt="CyberSafe Logo" class="site-logo">
+        <p>Your Guide to a Safer Digital World</p>
+    </header>
+
+    <nav>
+        <a href="CyberSafe.html" class="active" aria-current="page">Home</a>
+        <a href="online_safety.html">Online Safety</a>
+        <a href="cyberbullying.html">Cyberbullying</a>
+        <a href="online_scams.html">Online Scams</a>
+        <a href="password_security.html">Password Security</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="resources.html">Resources</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section class="welcome">
+            <p class="section-label">YOUR GUIDE TO INTERNET SAFETY</p>
+            <h2>Welcome to CyberSafe!</h2>
+            <p>
+                The internet helps us learn, communicate, and have fun.
+                However, it is important to know how to stay safe while
+                using it. CyberSafe provides simple tips to help you
+                protect yourself online.
+            </p>
+        </section>
+
+        <section class="topics">
+            <h2>Explore Internet Safety</h2>
+
+            <section class="topic-grid">
+
+                <article class="topic-card">
+                    <h3>Online Safety</h3>
+                    <p>Learn how to browse the internet safely and avoid online risks.</p>
+                    <a href="online_safety.html">Learn More</a>
+                </article>
+
+                <article class="topic-card">
+                    <h3>Cyberbullying</h3>
+                    <p>Understand cyberbullying and learn how to respond to it.</p>
+                    <a href="cyberbullying.html">Learn More</a>
+                </article>
+
+                <article class="topic-card">
+                    <h3>Online Scams</h3>
+                    <p>Recognize suspicious messages, fake offers, and online tricks.</p>
+                    <a href="online_scams.html">Learn More</a>
+                </article>
+
+                <article class="topic-card">
+                    <h3>Password Security</h3>
+                    <p>Discover ways to create and protect strong passwords.</p>
+                    <a href="password_security.html">Learn More</a>
+                </article>
+
+                <article class="topic-card">
+                    <h3>Privacy</h3>
+                    <p>Learn how to protect your personal information online.</p>
+                    <a href="privacy.html">Learn More</a>
+                </article>
+
+                <article class="topic-card">
+                    <h3>Helpful Resources</h3>
+                    <p>Find trusted websites and videos about internet safety.</p>
+                    <a href="resources.html">Learn More</a>
+                </article>
+
+            </section>
+        </section>
+
+        <section class="challenge">
+            <p class="section-label">THINK BEFORE YOU CLICK</p>
+            <h2>What Would You Do?</h2>
+
+            <p>
+                Imagine receiving an email with your school's logo.
+                It says that your student account needs to be updated.
+                It also warns that you may receive an extra fee if you
+                do not update it before the deadline.
+            </p>
+
+            <p>
+                You click the link, and it takes you to a page that looks
+                exactly like your school's login page.
+            </p>
+
+            <h3>Would you enter your details before the deadline or after it?</h3>
+            <p>Think about your answer before revealing the explanation.</p>
+
+            <button type="button" onclick="showAnswer()" aria-expanded="false" id="answer-button">
+                Show Answer
+            </button>
+
+            <section id="answer" hidden>
+                <h3>The correct answer is: Neither!</h3>
+                <p>
+                    The email could be a phishing scam. The fake page may
+                    collect your username and password.
+                </p>
+                <p>
+                    Scammers can use your login details to access your
+                    account, change your password, or view your private
+                    information.
+                </p>
+                <p>
+                    Do not enter your details. Close the page and check
+                    through your school's official website or office
+                    instead.
+                </p>
+            </section>
+        </section>
+
+        <aside class="reminder">
+            <h3>Remember!</h3>
+            <p>
+                Always think before you click, share, or download.
+                Staying safe online starts with smart decisions.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CyberSafe. Stay Smart. Stay Safe.</p>
+    </footer>
+
+    <script>
+        function showAnswer() {
+            document.getElementById("answer").hidden = false;
+            document.getElementById("answer-button").setAttribute("aria-expanded", "true");
+        }
+    </script>
+
+</body>
+</html>
