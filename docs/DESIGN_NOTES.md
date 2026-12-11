@@ -21,7 +21,7 @@ The website uses the following persuasive elements:
 | Perceivable | Images on the website | Visitors who cannot see images may miss information. | Added alternative text to images. |
 | Operable | Navigation menu | Visitors may have difficulty identifying the current page. | Highlighted the active navigation link. |
 | Understandable | Website content | Difficult words may confuse beginners. | Used simple words and clear explanations. |
-| Robust | HTML structure | Incorrect HTML structure may cause display problems in browsers. | Used basic HTML elements and organized page sections. |
+| Robust | HTML structure | Incorrect HTML structure may cause display problems in browsers. | Used semantic HTML elements such as header, nav, main, section, article, and footer to organize the website content. |
 
 ## 4. Design Trade-Offs
 
