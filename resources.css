@@ -91,7 +91,8 @@ main {
 .welcome h2,
 .resource-section h2,
 .video-section h2,
-.references-section h2 {
+.references-section h2,
+.chart-section h2 {
     color: #0753a5;
 }
 
@@ -184,7 +185,6 @@ main {
     height: 180px;
     margin: 12px auto;
     object-fit: contain;
-
 }
 
 /* APA references section */
@@ -231,6 +231,102 @@ main {
     color: #526b7c;
     font-size: 13px;
     margin-top: 15px;
+}
+
+/* FTC chart section */
+.chart-section {
+    background-color: #eaf6ff;
+    border: 1px solid #a9cde3;
+    border-left: 5px solid #1685bd;
+    padding: 22px;
+    margin-top: 35px;
+    border-radius: 8px;
+}
+
+.chart-section h2 {
+    color: #0753a5;
+}
+
+.chart-section figure {
+    background-color: white;
+    border: 1px solid #c4ddeb;
+    border-radius: 7px;
+    padding: 18px;
+    margin: 18px 0;
+}
+
+.chart-section figcaption {
+    font-weight: bold;
+    color: #0753a5;
+    margin-bottom: 12px;
+}
+
+.chart-bars {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.chart-bars li {
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+.bar {
+    display: block;
+    height: 18px;
+    background-color: #1685bd;
+    border-radius: 4px;
+    margin-top: 6px;
+    max-width: 100%;
+}
+
+.bar-2020 {
+    width: 74%;
+}
+
+.bar-2021 {
+    width: 88%;
+}
+
+.bar-2022 {
+    width: 76%;
+}
+
+.bar-2023 {
+    width: 79%;
+}
+
+.bar-2024 {
+    width: 93%;
+}
+
+/* Chart data table */
+.chart-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+    background-color: white;
+}
+
+.chart-section th,
+.chart-section td {
+    border: 1px solid #a9cde3;
+    padding: 10px;
+    text-align: left;
+}
+
+.chart-section th {
+    background-color: #0753a5;
+    color: white;
+}
+
+.chart-section tr:nth-child(even) {
+    background-color: #eaf6ff;
+}
+
+.chart-section a {
+    color: #0753a5;
 }
 
 /* Reminder */
@@ -286,11 +382,21 @@ footer {
     .reference-list {
         padding: 15px 20px;
     }
+
+    .chart-section {
+        padding: 15px;
+    }
 }
 
 /* Mobile screens */
 @media screen and (max-width: 500px) {
     main {
         width: 88%;
+    }
+
+    .chart-section th,
+    .chart-section td {
+        padding: 7px;
+        font-size: 14px;
     }
 }
