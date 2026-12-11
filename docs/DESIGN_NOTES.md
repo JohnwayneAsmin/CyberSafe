@@ -8,11 +8,12 @@ The target audience of CyberSafe is students and other internet users who want t
 
 The goal of CyberSafe is to encourage visitors to practice safe and responsible internet use.
 
-The website uses the following persuasive elements:
-- Safety tips that visitors can apply in their daily online activities.
-- Reminders about protecting passwords and personal information.
-- Examples of online threats that help visitors recognize possible risks.
-- Videos and learning resources that encourage visitors to learn more.
+**Persuasive Elements Used:**
+
+- Topic cards that encourage visitors to explore different internet safety topics.
+- The "What Would You Do?" activity that helps visitors think carefully before clicking suspicious links.
+- Safety reminders about protecting passwords and personal information.
+- Helpful links and videos that encourage visitors to learn more about online safety.
 
 ## 3. Accessibility Self-Check
 
